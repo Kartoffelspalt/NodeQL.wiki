@@ -282,15 +282,6 @@ Supported languages:
 
 - German
 - English
-- French
-- Spanish
-- Italian
-- Portuguese
-- Turkish
-- Arabic with RTL
-- Japanese
-- Korean
-- Chinese
 
 After text changes, run:
 
